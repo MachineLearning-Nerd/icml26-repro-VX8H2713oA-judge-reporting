@@ -1,0 +1,15 @@
+{
+  "claim_1": "verified",
+  "claim_2": "verified",
+  "max_abs_naive_bias": 0.3001263,
+  "max_abs_plugin_bias_interior": 0.005842571650913855,
+  "plugin_coverage_min_interior": 0.9363,
+  "plugin_coverage_max_interior": 0.9617,
+  "naive_under_5pct_count": 16,
+  "q_star": 0.8535533905932737,
+  "q09_lower": 0.1692810861169261,
+  "q09_upper": 0.830718913883074,
+  "regime_mc_agreements": 9,
+  "regime_mc_total": 9,
+  "favorable_width_monotone": true
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "title": "Repro - Correctly Reporting LLM-as-a-Judge Evaluations",
+  "emoji": "🎯",
+  "space_id": "DineshAI/VX8H2713oA",
+  "paper": {
+    "arxiv_id": "2511.21140"
+  },
+  "tags": [
+    "icml2026-repro",
+    "paper-VX8H2713oA"
+  ],
+  "updated_at": "2026-07-16T17:03:13+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Repro - Correctly Reporting LLM-as-a-Judge Evaluations",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "judge-reporting-repro",
+        "title": "judge-reporting-repro",
+        "file": "pages/judge-reporting-repro/page.md",
+        "children": []
+      },
+      {
+        "slug": "00-scored-evidence-summary",
+        "title": "00 - Scored evidence summary",
+        "file": "pages/00-scored-evidence-summary/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-1-plug-in-correction",
+        "title": "Claim 1 - Plug-in correction",
+        "file": "pages/claim-1-plug-in-correction/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-2-reliability-regimes",
+        "title": "Claim 2 - Reliability regimes",
+        "file": "pages/claim-2-reliability-regimes/page.md",
+        "children": []
+      },
+      {
+        "slug": "methods-limitations-and-conclusion",
+        "title": "Methods, limitations, and conclusion",
+        "file": "pages/methods-limitations-and-conclusion/page.md",
+        "children": []
+      }
+    ]
+  },
+  "agent_view_tokens": 1833,
+  "revision": "1784221393889235033"
+}
