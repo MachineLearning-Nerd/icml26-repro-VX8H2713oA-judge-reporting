@@ -91,9 +91,12 @@ nonzero.
   `725428d9b37c61591d82ae0cfc86766ccd937fc37f6a7eb7ba04103b18a6c019`.
 - arXiv v4 PDF SHA-256:
   `6ab274474e536811445aa2fe4d472abec2bcbd08513c42b598240317abbaa63c`.
-- Locked Python `3.12.*` environment; exact versions are in `uv.lock`.
+- Locked Python `3.12.12`; NumPy `2.3.5`, pandas `3.0.3`, Matplotlib
+  `3.11.0`, SciPy `1.16.3`, and pytest `9.0.2`.
 - Hugging Face `cpu-upgrade`: official allocation 8 vCPU/32 GB/50 GB.
 - Checker estimate: one core, under one minute; no stochastic seed required.
+- Git `ebebf079e8f2a5d44927fe05060438346b3517a2`, OpenResearch run
+  `f6a8f523-4212-461f-b03d-0d8d1798ca7d`, cumulative runtime 6.452 seconds.
 - The cumulative suite also reruns the accepted Claims 1–2 seeds `1234, 738`.
 
 This falsifies only the literal strict universal wording. It does not refute a

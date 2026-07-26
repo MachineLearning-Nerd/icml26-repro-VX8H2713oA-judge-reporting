@@ -57,8 +57,9 @@ checker scanned all 199 positive allocations at total budget 200. Ratio error
 decreased strictly along all three paths. For `q0_tilde>=0.999`, the rounded
 paper allocation matched an exhaustive integer optimum at 6/6 points.
 
-The [raw 12-row CSV](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-4/raw_allocation_sweep.csv)
-and [evaluator-visible verifier](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-4/verifier.py)
+The [raw 12-row CSV](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-4/raw_allocation_sweep.csv),
+[independent checker](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-4/independent_checker.py),
+and [fail-closed verifier](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-4/verifier.py)
 are directly downloadable.
 
 The negative control reverses `m0/m1`. At
@@ -76,10 +77,19 @@ NEGATIVE_CONTROL_REJECTED: reversed allocation inflates squared width by more th
 uv sync --frozen && .venv/bin/python reproduction/run_all.py
 ```
 
-The environment is locked to Python `3.12.*`; the formal run uses HF
-`cpu-upgrade` (officially 8 vCPU/32 GB/50 GB), though the deterministic scan
-needs one core for under one minute. No seed is needed; cumulative earlier
-claims retain seeds `1234,738`.
+The environment is locked to Python `3.12.12` with NumPy `2.3.5`, pandas
+`3.0.3`, Matplotlib `3.11.0`, SciPy `1.16.3`, and pytest `9.0.2`. The formal
+run used HF `cpu-upgrade` (officially 8 vCPU/32 GB/50 GB), though the
+deterministic scan needs one core for under one minute. It ran at Git
+`7930e3bb471156067f0ebac890fa1a36ba0cd35a`, OpenResearch run
+`1b58551f-9241-42c3-b375-c5de0003fe94`, in 6.493 cumulative seconds. No seed
+is needed; cumulative earlier claims retain seeds `1234,738`.
+
+The source anchor is arXiv:2511.21140v4 Section 5.2, Proposition 5.2 and
+Algorithm 1. The retrieved v4 PDF SHA-256 is
+`6ab274474e536811445aa2fe4d472abec2bcbd08513c42b598240317abbaa63c`;
+the source tar SHA-256 is
+`725428d9b37c61591d82ae0cfc86766ccd937fc37f6a7eb7ba04103b18a6c019`.
 
 Endpoint clipping and the ignored center shift are outside this smooth
 optimization contract. Algorithm 1's pilot noise and realized interval

@@ -49,6 +49,14 @@ seeds, CPU/runtime, limitations, and deviations inline. Every raw/code link
 targets a text file in this Space. The release allowlist and SHA-256 manifest
 are under `evidence/release/`.
 
+Reviewer-facing release records:
+
+- [visibility matrix](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/release/visibility_matrix.md)
+- [evaluator-blind red-team record](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/release/evaluator_blind_red_team.md)
+- [final release report](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/release/release_report.md)
+- [exact text upload allowlist](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/release/upload_allowlist.txt)
+- [SHA-256 upload manifest](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/release/upload_manifest.sha256)
+
 ## Publication action
 
 After the final release-gate run and evaluator-blind traversal pass, the exact

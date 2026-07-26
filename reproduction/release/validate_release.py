@@ -96,6 +96,7 @@ def validate_claim_pages() -> None:
             "VERIFIED",
             "asymptotic",
             "raw 12-row CSV",
+            "independent checker",
             "reversed",
         ),
         "claim-5-paper-scale-monte-carlo": (
@@ -110,6 +111,8 @@ def validate_claim_pages() -> None:
         for needle in needles:
             assert needle in text, f"{slug} missing {needle}"
         assert "cpu-upgrade" in text
+        assert "Python `3.12.12`" in text
+        assert "6ab274474e536811445aa2fe4d472abec" in text
 
     summary = (
         SPACE / "pages" / "00-current-release-summary" / "page.md"
@@ -191,8 +194,10 @@ def validate_allowlist_and_hashes() -> None:
         ".md", ".json", ".csv", ".py", ".txt", ".sha256"
     } for line in allowlist)
 
+    manifest_path = "evidence/release/upload_manifest.sha256"
+    assert manifest_path in allowlist
     manifest = parse_manifest(RELEASE / "upload_manifest.sha256")
-    assert set(manifest) == set(allowlist)
+    assert set(manifest) == set(allowlist) - {manifest_path}
     for relative, expected in manifest.items():
         assert sha256(SPACE / relative) == expected
 

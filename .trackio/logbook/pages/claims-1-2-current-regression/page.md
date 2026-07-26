@@ -65,8 +65,21 @@ control makes the verifier exit nonzero.
 uv sync --frozen && .venv/bin/python reproduction/run_all.py
 ```
 
-The final cumulative run uses HF `cpu-upgrade`; exact Python and package
-versions are in `uv.lock`. The Monte Carlo is source-faithful synthetic
-evidence, not a real-world benchmark result. Boundary theta values are excluded
-only from the maximum adjusted-bias headline because untruncated estimates have
-known endpoint behavior; every row remains in the downloadable raw data.
+The frozen baseline evidence ran at Git
+`d99309bf70cbf55591722d18693504ce2ab6aafb`, OpenResearch run
+`82e7eeb3-3e68-4e09-8bbd-47fb5d3ce5a3`. The cumulative runner took 6.050
+seconds. Scientific demand was estimated at one core; the formal run used HF
+`cpu-upgrade`, whose official allocation was 8 vCPU/32 GB/50 GB.
+
+The locked runtime was Python `3.12.12` with NumPy `2.3.5`, pandas `3.0.3`,
+Matplotlib `3.11.0`, SciPy `1.16.3`, and pytest `9.0.2`. Source anchors are
+arXiv:2511.21140v4 Sections 3 and 6.1, Equations 7–11. The retrieved v4 PDF
+SHA-256 is
+`6ab274474e536811445aa2fe4d472abec2bcbd08513c42b598240317abbaa63c`;
+the source tar SHA-256 is
+`725428d9b37c61591d82ae0cfc86766ccd937fc37f6a7eb7ba04103b18a6c019`.
+
+The Monte Carlo is source-faithful synthetic evidence, not a real-world
+benchmark result. Boundary theta values are excluded only from the maximum
+adjusted-bias headline because untruncated estimates have known endpoint
+behavior; every row remains in the downloadable raw data.

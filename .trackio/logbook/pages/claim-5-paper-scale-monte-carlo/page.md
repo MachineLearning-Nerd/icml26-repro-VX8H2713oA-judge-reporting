@@ -74,6 +74,16 @@ Generation ran on HF `cpu-upgrade` (official 8 vCPU/32 GB/50 GB) at Git
 one core with uncertain runtime; the cumulative runner took 8.048 seconds and
 conservatively cost one billed minute, about $0.0005.
 
+The frozen evidence was independently rechecked at Git
+`91abd1e7ad99dd4c274ad8809b14d3df877746b5`, OpenResearch run
+`ee81c4c8-8b1b-44de-9da0-723570e06c33`, in 8.969 cumulative seconds. The
+locked runtime was Python `3.12.12` with NumPy `2.3.5`, pandas `3.0.3`,
+Matplotlib `3.11.0`, SciPy `1.16.3`, and pytest `9.0.2`. The retrieved v4 PDF
+SHA-256 is
+`6ab274474e536811445aa2fe4d472abec2bcbd08513c42b598240317abbaa63c`;
+the source tar SHA-256 is
+`725428d9b37c61591d82ae0cfc86766ccd937fc37f6a7eb7ba04103b18a6c019`.
+
 Boundary clipping raises maximum adjusted bias over all theta to 0.0300; the
 0.009805 headline is explicitly the 19-point interior. Monte Carlo validates
 the stated synthetic design, not every seed or the paper's real-world

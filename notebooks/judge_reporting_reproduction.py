@@ -1,61 +1,58 @@
 import marimo
 
-__generated_with = "0.18.4"
+__generated_with = "0.23.15"
 app = marimo.App(width="medium")
 
 
 @app.cell
 def _():
     import marimo as mo
+
     return (mo,)
 
 
 @app.cell
 def _(mo):
-    mo.md(
-        r"""
-        # Correctly reporting LLM-as-a-judge evaluations
+    mo.md(r"""
+    # Correctly reporting LLM-as-a-judge evaluations
 
-        ![Headline evidence](https://raw.githubusercontent.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/main/reports/judge-reporting/images/01_headline_interval_length.svg)
+    ![Headline evidence](https://raw.githubusercontent.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/main/reports/judge-reporting/images/01_headline_interval_length.svg)
 
-        **Observed first:** at the paper's exact Monte Carlo scale, adaptive
-        calibration shortened complete-grid mean interval length from
-        **0.200268 to 0.190870 (4.693%)**. The paired difference was
-        `-0.0093985`, 95% CI `[-0.0095385,-0.0092585]`.
+    **Observed first:** at the paper's exact Monte Carlo scale, adaptive
+    calibration shortened complete-grid mean interval length from
+    **0.200268 to 0.190870 (4.693%)**. The paired difference was
+    `-0.0093985`, 95% CI `[-0.0095385,-0.0092585]`.
 
-        This tutorial embeds the small results below. It does **not** rerun the
-        formal 840,000-replication campaign.
-        """
-    )
+    This tutorial embeds the small results below. It does **not** rerun the
+    formal 840,000-replication campaign.
+    """)
     return
 
 
 @app.cell
 def _(mo):
-    mo.md(
-        r"""
-        ## Why a correction is needed
+    mo.md(r"""
+    ## Why a correction is needed
 
-        Let `theta` be true accuracy, `q0` judge specificity, and `q1` judge
-        sensitivity. The fraction called correct by the judge is
+    Let `theta` be true accuracy, `q0` judge specificity, and `q1` judge
+    sensitivity. The fraction called correct by the judge is
 
-        \[
-        p=(1-\theta)(1-q_0)+\theta q_1.
-        \]
+    \[
+    p=(1-\theta)(1-q_0)+\theta q_1.
+    \]
 
-        Solving gives the paper's plug-in estimator:
+    Solving gives the paper's plug-in estimator:
 
-        \[
-        \hat\theta =
-        \frac{\hat p+\hat q_0-1}{\hat q_0+\hat q_1-1}.
-        \]
+    \[
+    \hat\theta =
+    \frac{\hat p+\hat q_0-1}{\hat q_0+\hat q_1-1}.
+    \]
 
-        Calibration uncertainty matters: the interval variance contains a
-        test term plus separate `q0` and `q1` calibration terms. Omitting them
-        removes more than 75% of the representative interior variance used by
-        the negative control.
-        """
-    )
+    Calibration uncertainty matters: the interval variance contains a
+    test term plus separate `q0` and `q1` calibration terms. Omitting them
+    removes more than 75% of the representative interior variance used by
+    the negative control.
+    """)
     return
 
 
@@ -146,31 +143,29 @@ def _(mo):
 
 @app.cell
 def _(mo):
-    mo.md(
-        r"""
-        ## The exact theorem counterexample
+    mo.md(r"""
+    ## The exact theorem counterexample
 
-        Proposition 5.1 permits `q=1` and says adjusted absolute bias is
-        *strictly* smaller for every theta when calibration is sufficiently
-        large. At `q=1`, both calibration estimates equal one almost surely,
-        so `theta_hat=p_hat` for every possible sample. At `theta=1/4`, exact
-        enumeration gives both expectations `1/4` and both absolute biases
-        zero. Equality contradicts the written strict inequality.
+    Proposition 5.1 permits `q=1` and says adjusted absolute bias is
+    *strictly* smaller for every theta when calibration is sufficiently
+    large. At `q=1`, both calibration estimates equal one almost surely,
+    so `theta_hat=p_hat` for every possible sample. At `theta=1/4`, exact
+    enumeration gives both expectations `1/4` and both absolute biases
+    zero. Equality contradicts the written strict inequality.
 
-        This falsifies only the literal theorem. A repaired non-strict theorem
-        or a domain excluding `q=1` and `theta=1/2` is a different claim.
+    This falsifies only the literal theorem. A repaired non-strict theorem
+    or a domain excluding `q=1` and `theta=1/2` is a different claim.
 
-        ## Evidence
+    ## Evidence
 
-        - [Illustrated report](https://github.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/blob/main/reports/judge-reporting/report.md)
-        - [Frozen Claim 5 JSON](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-5/raw_paper_scale_results.json)
-        - [Exact Claim 3 certificate](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-3/raw_exact_certificate.json)
-        - [Claim 4 allocation sweep](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-4/raw_allocation_sweep.csv)
+    - [Illustrated report](https://github.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/blob/main/reports/judge-reporting/report.md)
+    - [Frozen Claim 5 JSON](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-5/raw_paper_scale_results.json)
+    - [Exact Claim 3 certificate](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-3/raw_exact_certificate.json)
+    - [Claim 4 allocation sweep](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-4/raw_allocation_sweep.csv)
 
-        These verdicts describe reproducible evidence. Only a future live
-        evaluator can change the previously judged 6/10 score.
-        """
-    )
+    These verdicts describe reproducible evidence. Only a future live
+    evaluator can change the previously judged 6/10 score.
+    """)
     return
 
 

@@ -15,8 +15,9 @@
 | [Claim 1 - Plug-in correction](#/claim-1-plug-in-correction) | Preserved judged full-credit evidence; included in cumulative regression |
 | [Claim 2 - Reliability regimes](#/claim-2-reliability-regimes) | Preserved judged full-credit evidence; included in cumulative regression |
 
-All five claim checks now have current evidence; release packaging and
-evaluator-visible red-team review remain in progress.
+All five claim checks now have current evidence. The candidate is sealed by a
+text-only upload allowlist and SHA-256 manifest, and the evaluator-blind review
+is linked from the current release summary.
 
 ## Navigation
 

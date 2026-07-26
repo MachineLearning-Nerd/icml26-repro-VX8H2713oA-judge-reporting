@@ -3,10 +3,21 @@
 
 import csv
 from pathlib import Path
+import subprocess
+import sys
+
+here = Path(__file__).parent
+checked = subprocess.run(
+    [sys.executable, str(here / "independent_checker.py")],
+    text=True,
+    capture_output=True,
+    check=True,
+)
+assert "CLAIM4_INDEPENDENT_CHECK=PASS" in checked.stdout
 
 rows = list(
     csv.DictReader(
-        (Path(__file__).parent / "raw_allocation_sweep.csv").open()
+        (here / "raw_allocation_sweep.csv").open()
     )
 )
 assert len(rows) == 12
@@ -33,6 +44,7 @@ assert all(
 )
 control = [row for row in rows if row["q0_tilde"] == 0.999]
 assert all(row["reversed_width2_inflation"] > 1.1 for row in control)
+print(checked.stdout, end="")
 print("near_one_exact_integer_optima=6/6")
 print("NEGATIVE_CONTROL_REJECTED: reversed allocation is materially worse")
 print("CLAIM_4_ALLOCATION_PROPOSITION=VERIFIED_ASYMPTOTIC")
