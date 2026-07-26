@@ -52,8 +52,8 @@ def main() -> int:
             "6ab274474e536811445aa2fe4d472abec2bcbd08513c42b598240317abbaa63c"
         ),
         "estimated_required_cores": 1,
-        "selected_compute": "local CPU",
-        "selected_flavor": "local (no flavor)",
+        "selected_compute": "Hugging Face CPU Job",
+        "selected_flavor": "cpu-upgrade",
         "actual_logical_cpus_visible": logical_cpus,
         "actual_affinity_cpus_visible": affinity_cpus,
         "python": platform.python_version(),
