@@ -1,0 +1,2 @@
+NEGATIVE_CONTROL_REJECTED: reversed allocation is significantly longer in all 42 theta-seed rows
+exit_code=25

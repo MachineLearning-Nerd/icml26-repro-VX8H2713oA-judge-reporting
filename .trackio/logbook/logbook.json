@@ -29,6 +29,12 @@
         "children": []
       },
       {
+        "slug": "claim-5-paper-scale-monte-carlo",
+        "title": "Claim 5 - Paper-scale adaptive Monte Carlo",
+        "file": "pages/claim-5-paper-scale-monte-carlo/page.md",
+        "children": []
+      },
+      {
         "slug": "judge-reporting-repro",
         "title": "judge-reporting-repro",
         "file": "pages/judge-reporting-repro/page.md",

@@ -1,0 +1,26 @@
+{
+  "claim_id": 5,
+  "paper_version": "arXiv:2511.21140v4",
+  "source_anchor": "Section 6.1 and Figure 5 (older judge record calls it Figure 4)",
+  "statement_type": "paper-scale Monte Carlo performance",
+  "parameters": {
+    "n": 1000,
+    "m": 200,
+    "m0_equal": 100,
+    "m1_equal": 100,
+    "q0": 0.7,
+    "q1": 0.9,
+    "theta_grid": "0,0.05,...,1",
+    "replications_per_theta_per_seed": 10000,
+    "m_pilot_per_label": 10,
+    "seeds": [20260726, 20260727]
+  },
+  "machine_predicates": [
+    "The adjusted estimator has lower maximum absolute bias than the naive estimator, and interior maximum absolute bias below 0.01.",
+    "At every theta-seed row, adjusted Equation 8 coverage lies in the predeclared Monte Carlo compatibility band [0.94,0.98] around nominal 0.95.",
+    "Averaged over the complete theta grid and both independent seeds, Algorithm 1 has a shorter mean interval than equal allocation and the paired 95% Monte Carlo interval for the mean difference is strictly below zero.",
+    "A reversed-allocation control is significantly longer than Algorithm 1 at every theta-seed row."
+  ],
+  "non_claim": "The paper does not explicitly claim strict pointwise dominance at every theta. The reproduction nevertheless reports and tests that stronger reading; it is false at pooled theta 0.55 and 0.60.",
+  "verdict": "VERIFIED"
+}

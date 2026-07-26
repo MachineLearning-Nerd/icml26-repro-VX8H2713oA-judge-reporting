@@ -1,0 +1,12 @@
+max_abs_naive_bias=0.3001227
+max_abs_adjusted_bias_all=0.030048277712
+max_abs_adjusted_bias_interior=0.00980491534
+equal_coverage_range=[0.9497,0.9715]
+adaptive_coverage_range=[0.9474,0.9692]
+overall_adaptive_minus_equal=-0.009398498372833334
+overall_difference_95ci=[-0.009538511824229899,-0.009258484921436768]
+overall_relative_reduction=0.046929596535
+pooled_theta_significantly_longer=[0.55,0.6]
+pooled_theta_significantly_shorter_count=18
+negative_control_rejections=42/42
+CLAIM5_INDEPENDENT_CHECK=PASS
