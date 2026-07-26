@@ -1,0 +1,2 @@
+NEGATIVE_CONTROL_REJECTED: numerator mutation breaks theta_hat == p_hat at q=1
+exit_code=23

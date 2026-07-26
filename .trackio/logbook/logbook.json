@@ -17,6 +17,12 @@
     "file": "pages/index.md",
     "children": [
       {
+        "slug": "claim-3-exact-proposition-audit",
+        "title": "Claim 3 - Exact Proposition 5.1 audit",
+        "file": "pages/claim-3-exact-proposition-audit/page.md",
+        "children": []
+      },
+      {
         "slug": "judge-reporting-repro",
         "title": "judge-reporting-repro",
         "file": "pages/judge-reporting-repro/page.md",
@@ -24,7 +30,7 @@
       },
       {
         "slug": "00-scored-evidence-summary",
-        "title": "00 - Scored evidence summary",
+        "title": "Historical rejected baseline - judged 6/10",
         "file": "pages/00-scored-evidence-summary/page.md",
         "children": []
       },

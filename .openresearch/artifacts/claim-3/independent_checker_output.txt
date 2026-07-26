@@ -1,0 +1,11 @@
+{
+  "absolute_adjusted_bias": "0",
+  "absolute_naive_bias": "0",
+  "expected_adjusted": "1/4",
+  "expected_naive": "1/4",
+  "p": "1/4",
+  "strict_inequality_holds": "false",
+  "theta": "1/4",
+  "total_probability": "1"
+}
+CLAIM3_INDEPENDENT_CHECK=PASS

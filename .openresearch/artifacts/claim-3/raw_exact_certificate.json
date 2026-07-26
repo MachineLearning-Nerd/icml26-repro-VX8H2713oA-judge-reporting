@@ -1,0 +1,39 @@
+{
+  "assumption_audit": {
+    "m_definition_holds": true,
+    "m_ge_explicit_threshold": true,
+    "q_in_domain": true,
+    "symmetric_q": true,
+    "theta_in_domain": true
+  },
+  "certificate": {
+    "absolute_adjusted_bias": "0",
+    "absolute_naive_bias": "0",
+    "expected_adjusted": "1/4",
+    "expected_naive": "1/4",
+    "identity": "At q=1, q0_hat=q1_hat=1 almost surely, so theta_hat=p_hat for every possible test sample.",
+    "strict_inequality_holds": false,
+    "total_enumerated_probability": "1"
+  },
+  "parameters": {
+    "m": 1000,
+    "m0": 500,
+    "m1": 500,
+    "n": 20,
+    "q": "1",
+    "q0": "1",
+    "q1": "1",
+    "theta": "1/4"
+  },
+  "source_hashes": {
+    "ar5iv_html_sha256": "6d22183e10123a4b6d4c141dd3858df07434874919fd84d7ce0280272e4fd98b",
+    "arxiv_pdf_v4_sha256": "6ab274474e536811445aa2fe4d472abec2bcbd08513c42b598240317abbaa63c",
+    "arxiv_source_sha256": "725428d9b37c61591d82ae0cfc86766ccd937fc37f6a7eb7ba04103b18a6c019",
+    "retrieved_utc": "2026-07-26T15:29:18Z"
+  },
+  "threshold": {
+    "exact": "2",
+    "formula": "2*q/(2*q-1)^2",
+    "m_over_threshold": "500"
+  }
+}

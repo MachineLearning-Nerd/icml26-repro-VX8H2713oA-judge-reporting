@@ -1,0 +1,16 @@
+{
+  "claim_id": 3,
+  "paper_version": "arXiv:2511.21140v4",
+  "source_anchor": "Section 5.1, Proposition 5.1 (label thm:bias), and Appendix proof",
+  "statement_type": "universal strict inequality",
+  "assumptions": [
+    "m := 2*m0 = 2*m1",
+    "q := q0 = q1",
+    "0.5 < q <= 1",
+    "m is sufficiently large, with displayed scale m >=~ 2q/(2q-1)^2",
+    "theta is in [0,1]"
+  ],
+  "machine_predicate": "For every allowed parameter tuple, abs(E[theta_hat]-theta) < abs(E[p_hat]-theta).",
+  "falsification_rule": "One exact tuple satisfying every assumption with a false strict inequality falsifies the literal universal statement.",
+  "verdict": "FALSIFIED"
+}
