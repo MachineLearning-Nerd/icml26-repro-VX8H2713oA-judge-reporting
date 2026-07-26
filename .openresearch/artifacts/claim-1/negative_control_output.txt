@@ -1,0 +1,2 @@
+NEGATIVE_CONTROL_REJECTED: missing denominator -1 breaks the plug-in identity
+exit_code=21

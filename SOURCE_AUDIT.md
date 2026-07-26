@@ -1,18 +1,28 @@
 # Source audit
 
-Primary source: arXiv:2511.21140v4. Official repository
-`UW-Madison-Lee-Lab/LLM-judge-reporting` is pinned for provenance at commit
-`082884d075188bed2f2645234fa2cc3050a517c5`; no official function is imported.
+Primary source: arXiv:2511.21140v4, retrieved 2026-07-26 with an explicit
+browser User-Agent.
 
-- Eq. (4)/(5): `theta=(p+q0-1)/(q0+q1-1)`.
-- Eq. (10): delta-method variance combines test prevalence and calibration
-  sensitivity/specificity uncertainty.
-- Proposition 6.1: compare this variance at `n→∞` with human-only
-  `theta(1-theta)/m`.
-- For `q0=q1=q`, the favorable interval is centered at 1/2 with radius
-  `sqrt(1/4-q(1-q)/(2q-1)^2)` and exists above
-  `q*=(1+1/sqrt(2))/2`.
+| Source | SHA-256 |
+| --- | --- |
+| ar5iv HTML | `6d22183e10123a4b6d4c141dd3858df07434874919fd84d7ce0280272e4fd98b` |
+| arXiv source archive | `725428d9b37c61591d82ae0cfc86766ccd937fc37f6a7eb7ba04103b18a6c019` |
+| arXiv v4 PDF | `6ab274474e536811445aa2fe4d472abec2bcbd08513c42b598240317abbaa63c` |
 
-The empirical paths are clean-room binomial simulations. Equality-boundary points
-are reported but excluded from strict Monte Carlo ordering tests.
+The authors' public repository was inspected at
+`082884d075188bed2f2645234fa2cc3050a517c5`.
 
+Important anchors:
+
+- Equation 7: plug-in point estimator.
+- Equations 8–11: adjusted Wald interval and three-source variance.
+- Proposition 5.1 (`thm:bias`): `m:=2m0=2m1`, `q:=q0=q1`,
+  `0.5<q<=1`, displayed scale `2q/(2q-1)^2`, strict bias ordering for every
+  theta. The live judge paraphrase omitted the leading factor two.
+- Proposition 5.2 (`thm:allocation`): adjusted judge rates close to one and
+  approximate CI-minimizing allocation ratio.
+- Appendix Algorithm 1: ten-per-label pilot example, add-one/add-two
+  smoothing, ratio allocation, rounding, and clamp.
+- Section 6.1/Figure 5: `n=1000,m=200,q0=.7,q1=.9`, 21 theta values and
+  10,000 replications. The current public script defaults to `m=500`; the
+  reproduction follows the paper's `m=200`.

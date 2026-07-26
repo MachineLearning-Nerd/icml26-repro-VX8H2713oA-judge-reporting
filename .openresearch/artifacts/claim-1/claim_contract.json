@@ -1,0 +1,7 @@
+{
+  "claim_id": 1,
+  "source_anchor": "arXiv:2511.21140v4, Section 4, Equation 7",
+  "assumptions": ["binary labels", "q0+q1>1", "independent test and calibration samples"],
+  "machine_predicate": "At the paper-scale grid, maximum interior plug-in absolute bias is below 0.007 and maximum naive absolute bias exceeds 0.29.",
+  "verdict": "VERIFIED"
+}

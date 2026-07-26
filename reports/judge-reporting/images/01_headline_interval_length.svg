@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img">
+<title>Adaptive allocation shortens intervals overall</title>
+<style>text{font-family:Inter,system-ui,sans-serif;fill:#172033}.grid{stroke:#d9e0ea;stroke-width:1}.axis{stroke:#536174;stroke-width:1.4}.tick{font-size:13px;fill:#536174}.legend{font-size:14px;font-weight:600}</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="92" y="34" font-size="24" font-weight="700">Adaptive allocation shortens intervals overall</text>
+<text x="92" y="59" font-size="14" fill="#536174">Two seeds × 10,000 replications per θ; complete-grid mean reduction 4.693%</text>
+<line class="grid" x1="92" y1="448.00" x2="886" y2="448.00"/>
+<text class="tick" x="80" y="452.00" text-anchor="end">0.05</text>
+<line class="grid" x1="92" y1="370.61" x2="886" y2="370.61"/>
+<text class="tick" x="80" y="374.61" text-anchor="end">0.1</text>
+<line class="grid" x1="92" y1="293.22" x2="886" y2="293.22"/>
+<text class="tick" x="80" y="297.22" text-anchor="end">0.15</text>
+<line class="grid" x1="92" y1="215.83" x2="886" y2="215.83"/>
+<text class="tick" x="80" y="219.83" text-anchor="end">0.2</text>
+<line class="grid" x1="92" y1="138.43" x2="886" y2="138.43"/>
+<text class="tick" x="80" y="142.43" text-anchor="end">0.25</text>
+<text class="tick" x="92.00" y="473" text-anchor="middle">0</text>
+<text class="tick" x="171.40" y="473" text-anchor="middle">0.1</text>
+<text class="tick" x="250.80" y="473" text-anchor="middle">0.2</text>
+<text class="tick" x="330.20" y="473" text-anchor="middle">0.3</text>
+<text class="tick" x="409.60" y="473" text-anchor="middle">0.4</text>
+<text class="tick" x="489.00" y="473" text-anchor="middle">0.5</text>
+<text class="tick" x="568.40" y="473" text-anchor="middle">0.6</text>
+<text class="tick" x="647.80" y="473" text-anchor="middle">0.7</text>
+<text class="tick" x="727.20" y="473" text-anchor="middle">0.8</text>
+<text class="tick" x="806.60" y="473" text-anchor="middle">0.9</text>
+<text class="tick" x="886.00" y="473" text-anchor="middle">1</text>
+<line class="axis" x1="92" y1="92" x2="92" y2="448"/>
+<line class="axis" x1="92" y1="448" x2="886" y2="448"/>
+<text x="489.0" y="500" font-size="14" text-anchor="middle">true accuracy θ</text>
+<text x="22" y="270.0" font-size="14" text-anchor="middle" transform="rotate(-90 22 270.0)">mean 95% interval length</text>
+<polyline points="92.00,315.32 131.70,251.03 171.40,194.16 211.10,153.46 250.80,134.37 290.50,131.88 330.20,141.58 369.90,156.13 409.60,169.78 449.30,183.45 489.00,194.76 528.70,203.34 568.40,211.19 608.10,216.33 647.80,218.74 687.50,219.67 727.20,222.55 766.90,234.20 806.60,264.83 846.30,318.92 886.00,387.95" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="92.00" cy="315.32" r="3.5" fill="#2563eb"/>
+<circle cx="131.70" cy="251.03" r="3.5" fill="#2563eb"/>
+<circle cx="171.40" cy="194.16" r="3.5" fill="#2563eb"/>
+<circle cx="211.10" cy="153.46" r="3.5" fill="#2563eb"/>
+<circle cx="250.80" cy="134.37" r="3.5" fill="#2563eb"/>
+<circle cx="290.50" cy="131.88" r="3.5" fill="#2563eb"/>
+<circle cx="330.20" cy="141.58" r="3.5" fill="#2563eb"/>
+<circle cx="369.90" cy="156.13" r="3.5" fill="#2563eb"/>
+<circle cx="409.60" cy="169.78" r="3.5" fill="#2563eb"/>
+<circle cx="449.30" cy="183.45" r="3.5" fill="#2563eb"/>
+<circle cx="489.00" cy="194.76" r="3.5" fill="#2563eb"/>
+<circle cx="528.70" cy="203.34" r="3.5" fill="#2563eb"/>
+<circle cx="568.40" cy="211.19" r="3.5" fill="#2563eb"/>
+<circle cx="608.10" cy="216.33" r="3.5" fill="#2563eb"/>
+<circle cx="647.80" cy="218.74" r="3.5" fill="#2563eb"/>
+<circle cx="687.50" cy="219.67" r="3.5" fill="#2563eb"/>
+<circle cx="727.20" cy="222.55" r="3.5" fill="#2563eb"/>
+<circle cx="766.90" cy="234.20" r="3.5" fill="#2563eb"/>
+<circle cx="806.60" cy="264.83" r="3.5" fill="#2563eb"/>
+<circle cx="846.30" cy="318.92" r="3.5" fill="#2563eb"/>
+<circle cx="886.00" cy="387.95" r="3.5" fill="#2563eb"/>
+<line x1="92" y1="78" x2="124" y2="78" stroke="#2563eb" stroke-width="3"/>
+<text class="legend" x="132" y="83">Equal m₀=m₁=100</text>
+<polyline points="92.00,341.99 131.70,272.34 171.40,215.38 211.10,177.01 250.80,160.20 290.50,157.82 330.20,162.75 369.90,170.95 409.60,178.40 449.30,186.03 489.00,194.14 528.70,201.93 568.40,210.04 608.10,217.29 647.80,225.32 687.50,233.75 727.20,242.42 766.90,254.78 806.60,282.22 846.30,335.36 886.00,409.00" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="92.00" cy="341.99" r="3.5" fill="#dc2626"/>
+<circle cx="131.70" cy="272.34" r="3.5" fill="#dc2626"/>
+<circle cx="171.40" cy="215.38" r="3.5" fill="#dc2626"/>
+<circle cx="211.10" cy="177.01" r="3.5" fill="#dc2626"/>
+<circle cx="250.80" cy="160.20" r="3.5" fill="#dc2626"/>
+<circle cx="290.50" cy="157.82" r="3.5" fill="#dc2626"/>
+<circle cx="330.20" cy="162.75" r="3.5" fill="#dc2626"/>
+<circle cx="369.90" cy="170.95" r="3.5" fill="#dc2626"/>
+<circle cx="409.60" cy="178.40" r="3.5" fill="#dc2626"/>
+<circle cx="449.30" cy="186.03" r="3.5" fill="#dc2626"/>
+<circle cx="489.00" cy="194.14" r="3.5" fill="#dc2626"/>
+<circle cx="528.70" cy="201.93" r="3.5" fill="#dc2626"/>
+<circle cx="568.40" cy="210.04" r="3.5" fill="#dc2626"/>
+<circle cx="608.10" cy="217.29" r="3.5" fill="#dc2626"/>
+<circle cx="647.80" cy="225.32" r="3.5" fill="#dc2626"/>
+<circle cx="687.50" cy="233.75" r="3.5" fill="#dc2626"/>
+<circle cx="727.20" cy="242.42" r="3.5" fill="#dc2626"/>
+<circle cx="766.90" cy="254.78" r="3.5" fill="#dc2626"/>
+<circle cx="806.60" cy="282.22" r="3.5" fill="#dc2626"/>
+<circle cx="846.30" cy="335.36" r="3.5" fill="#dc2626"/>
+<circle cx="886.00" cy="409.00" r="3.5" fill="#dc2626"/>
+<line x1="337" y1="78" x2="369" y2="78" stroke="#dc2626" stroke-width="3"/>
+<text class="legend" x="377" y="83">Algorithm 1 adaptive</text>
+</svg>

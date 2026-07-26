@@ -1,0 +1,4 @@
+plugin_coverage_min_interior=0.9363
+plugin_coverage_max_interior=0.9617
+test_plus_calibration_variance_over_test_only_at_theta_0.5=4.125
+CLAIM_2_THREE_SOURCE_WALD_CI=VERIFIED

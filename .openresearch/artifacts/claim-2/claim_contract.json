@@ -1,0 +1,7 @@
+{
+  "claim_id": 2,
+  "source_anchor": "arXiv:2511.21140v4, Section 4, Equations 8-11",
+  "assumptions": ["binary labels", "q0+q1>1", "independent binomial test and calibration estimates", "Wald/delta approximation"],
+  "machine_predicate": "The implemented variance contains positive n, m0, and m1 contributions and paper-scale interior coverage lies in [0.93,0.98].",
+  "verdict": "VERIFIED"
+}

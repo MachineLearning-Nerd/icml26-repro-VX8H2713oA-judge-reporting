@@ -10,12 +10,24 @@
     "icml2026-repro",
     "paper-VX8H2713oA"
   ],
-  "updated_at": "2026-07-16T17:03:13+00:00",
+  "updated_at": "2026-07-26T16:13:05+00:00",
   "root": {
     "slug": "index",
     "title": "Repro - Correctly Reporting LLM-as-a-Judge Evaluations",
     "file": "pages/index.md",
     "children": [
+      {
+        "slug": "00-current-release-summary",
+        "title": "00 - Current release summary",
+        "file": "pages/00-current-release-summary/page.md",
+        "children": []
+      },
+      {
+        "slug": "claims-1-2-current-regression",
+        "title": "Claims 1-2 - Current cumulative verification",
+        "file": "pages/claims-1-2-current-regression/page.md",
+        "children": []
+      },
       {
         "slug": "claim-3-exact-proposition-audit",
         "title": "Claim 3 - Exact Proposition 5.1 audit",
@@ -67,5 +79,5 @@
     ]
   },
   "agent_view_tokens": 1833,
-  "revision": "1784221393889235033"
+  "revision": "1785082385422527000"
 }

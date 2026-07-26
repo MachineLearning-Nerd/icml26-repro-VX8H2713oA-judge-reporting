@@ -1,0 +1,4 @@
+population_plugin_identity_error=0
+max_abs_naive_bias=0.3001263
+max_abs_plugin_bias_interior=0.005842571650913855
+CLAIM_1_PLUGIN_CORRECTION=VERIFIED

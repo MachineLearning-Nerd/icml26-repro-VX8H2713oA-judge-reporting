@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img">
+<title>Proposition 5.2 converges to the exact optimum</title>
+<style>text{font-family:Inter,system-ui,sans-serif;fill:#172033}.grid{stroke:#d9e0ea;stroke-width:1}.axis{stroke:#536174;stroke-width:1.4}.tick{font-size:13px;fill:#536174}.legend{font-size:14px;font-weight:600}</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="92" y="34" font-size="24" font-weight="700">Proposition 5.2 converges to the exact optimum</text>
+<text x="92" y="59" font-size="14" fill="#536174">Higher is better: −log10(relative ratio error); 6/6 near-one integer optima matched</text>
+<line class="grid" x1="92" y1="448.00" x2="886" y2="448.00"/>
+<text class="tick" x="80" y="452.00" text-anchor="end">0</text>
+<line class="grid" x1="92" y1="368.89" x2="886" y2="368.89"/>
+<text class="tick" x="80" y="372.89" text-anchor="end">1</text>
+<line class="grid" x1="92" y1="289.78" x2="886" y2="289.78"/>
+<text class="tick" x="80" y="293.78" text-anchor="end">2</text>
+<line class="grid" x1="92" y1="210.67" x2="886" y2="210.67"/>
+<text class="tick" x="80" y="214.67" text-anchor="end">3</text>
+<line class="grid" x1="92" y1="131.56" x2="886" y2="131.56"/>
+<text class="tick" x="80" y="135.56" text-anchor="end">4</text>
+<text class="tick" x="92.00" y="473" text-anchor="middle">0.9</text>
+<text class="tick" x="356.67" y="473" text-anchor="middle">0.99</text>
+<text class="tick" x="621.33" y="473" text-anchor="middle">0.999</text>
+<text class="tick" x="886.00" y="473" text-anchor="middle">0.9999</text>
+<line class="axis" x1="92" y1="92" x2="92" y2="448"/>
+<line class="axis" x1="92" y1="448" x2="886" y2="448"/>
+<text x="489.0" y="500" font-size="14" text-anchor="middle">true accuracy θ</text>
+<text x="22" y="270.0" font-size="14" text-anchor="middle" transform="rotate(-90 22 270.0)">digits of ratio agreement</text>
+<polyline points="92.00,441.39 356.67,340.23 621.33,259.53 886.00,180.26" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="92.00" cy="441.39" r="3.5" fill="#2563eb"/>
+<circle cx="356.67" cy="340.23" r="3.5" fill="#2563eb"/>
+<circle cx="621.33" cy="259.53" r="3.5" fill="#2563eb"/>
+<circle cx="886.00" cy="180.26" r="3.5" fill="#2563eb"/>
+<line x1="92" y1="78" x2="124" y2="78" stroke="#2563eb" stroke-width="3"/>
+<text class="legend" x="132" y="83">p̃=0.2</text>
+<polyline points="92.00,367.12 356.67,280.63 621.33,200.86 886.00,121.68" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="92.00" cy="367.12" r="3.5" fill="#dc2626"/>
+<circle cx="356.67" cy="280.63" r="3.5" fill="#dc2626"/>
+<circle cx="621.33" cy="200.86" r="3.5" fill="#dc2626"/>
+<circle cx="886.00" cy="121.68" r="3.5" fill="#dc2626"/>
+<line x1="337" y1="78" x2="369" y2="78" stroke="#dc2626" stroke-width="3"/>
+<text class="legend" x="377" y="83">p̃=0.5</text>
+<polyline points="92.00,386.24 356.67,304.03 621.33,224.63 886.00,145.49" fill="none" stroke="#059669" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="92.00" cy="386.24" r="3.5" fill="#059669"/>
+<circle cx="356.67" cy="304.03" r="3.5" fill="#059669"/>
+<circle cx="621.33" cy="224.63" r="3.5" fill="#059669"/>
+<circle cx="886.00" cy="145.49" r="3.5" fill="#059669"/>
+<line x1="582" y1="78" x2="614" y2="78" stroke="#059669" stroke-width="3"/>
+<text class="legend" x="622" y="83">p̃=0.8</text>
+</svg>
