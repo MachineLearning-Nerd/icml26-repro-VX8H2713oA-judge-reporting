@@ -23,6 +23,12 @@
         "children": []
       },
       {
+        "slug": "claim-4-allocation-optimality",
+        "title": "Claim 4 - Allocation optimality",
+        "file": "pages/claim-4-allocation-optimality/page.md",
+        "children": []
+      },
+      {
         "slug": "judge-reporting-repro",
         "title": "judge-reporting-repro",
         "file": "pages/judge-reporting-repro/page.md",

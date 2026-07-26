@@ -1,0 +1,4 @@
+CLAIM4_INDEPENDENT_CHECK=PASS
+ratio_error_strictly_decreases_on_all_three_paths=true
+max_ratio_error_at_q0_0.9999=0.000412706353173
+near_one_exact_integer_optima=6/6

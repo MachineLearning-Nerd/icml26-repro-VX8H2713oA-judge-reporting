@@ -1,0 +1,19 @@
+{
+  "claim_id": 4,
+  "paper_version": "arXiv:2511.21140v4",
+  "source_anchor": "Section 5.2, Proposition 5.2 (label thm:allocation), Equation 8, and Appendix Algorithm 1",
+  "statement_type": "asymptotic allocation optimum",
+  "assumptions": [
+    "p_tilde is in (0,1)",
+    "q0_tilde and q1_tilde approach 1 from below",
+    "q0_tilde+q1_tilde>1",
+    "the adjusted estimates are held fixed while the fixed calibration budget is allocated",
+    "the negligible center shift and [0,1] endpoint clipping are excluded from the width objective, as stated immediately before the proposition"
+  ],
+  "machine_predicates": [
+    "Differentiate the allocation-dependent squared-width objective and verify its unique continuous minimizer.",
+    "For q0_tilde=1-a*epsilon and q1_tilde=1-b*epsilon with fixed positive a,b, verify exact_ratio/paper_ratio tends to 1 as epsilon tends to 0.",
+    "Exhaustively search every feasible integer allocation at budget 200; on the predeclared q0_tilde>=0.999 grid, the rounded paper allocation must equal an exhaustive optimum."
+  ],
+  "verdict": "VERIFIED"
+}

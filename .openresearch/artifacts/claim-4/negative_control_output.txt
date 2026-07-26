@@ -1,0 +1,2 @@
+NEGATIVE_CONTROL_REJECTED: reversed allocation inflates squared width by more than 10% at all three control points
+exit_code=24

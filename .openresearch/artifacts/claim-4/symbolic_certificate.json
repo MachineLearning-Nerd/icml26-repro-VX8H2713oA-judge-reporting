@@ -1,0 +1,13 @@
+{
+  "allocation_objective": "A/m0_tilde+B/m1_tilde, with A=(1-theta_tilde)^2*q0_tilde*(1-q0_tilde), B=theta_tilde^2*q1_tilde*(1-q1_tilde)",
+  "budget_constraint": "m0_tilde+m1_tilde=M",
+  "first_derivative": "-A/m0_tilde^2+B/(M-m0_tilde)^2",
+  "second_derivative": "2A/m0_tilde^3+2B/(M-m0_tilde)^3",
+  "derivative_second_order_positive": true,
+  "exact_stationary_ratio": "((1-theta_tilde)/theta_tilde)*sqrt(q0_tilde*(1-q0_tilde)/(q1_tilde*(1-q1_tilde)))",
+  "paper_asymptotic_ratio": "(1/p_tilde-1)*sqrt((1-q0_tilde)/(1-q1_tilde))",
+  "asymptotic_path": "q0_tilde=1-a*epsilon, q1_tilde=1-b*epsilon, fixed p_tilde in (0,1), fixed a,b>0",
+  "limit_of_theta_tilde": "p_tilde",
+  "limit_of_sqrt_q0_over_q1": 1,
+  "limit_of_exact_over_paper": 1
+}
