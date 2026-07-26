@@ -1,0 +1,22 @@
+[project]
+name = "judge-reporting-reproduction"
+version = "0.1.0"
+description = "Claim-by-claim CPU reproduction of arXiv:2511.21140v4"
+requires-python = "==3.12.*"
+dependencies = [
+    "matplotlib==3.11.0",
+    "numpy==2.3.5",
+    "pandas==3.0.3",
+    "scipy==1.16.3",
+]
+
+[dependency-groups]
+dev = [
+    "marimo==0.18.4",
+    "pytest==9.0.2",
+    "trackio==0.31.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["reproduction"]
+
