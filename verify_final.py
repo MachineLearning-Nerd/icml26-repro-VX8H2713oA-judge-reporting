@@ -96,7 +96,7 @@ def check_contracts() -> None:
     symbolic = json.loads(
         (ROOT / ".openresearch/artifacts/claim-4/symbolic_certificate.json").read_text()
     )
-    if symbolic.get("limit_of_exact_over_paper") != "1":
+    if symbolic.get("limit_of_exact_over_paper") != 1:
         fail("Claim 4 symbolic limit is missing")
 
     claim5 = json.loads(
