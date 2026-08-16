@@ -1,4 +1,4 @@
-# Reporting LLM-as-a-Judge evaluations: a claim-by-claim reproduction
+# Reporting LLM-as-a-Judge evaluations: a scoped claim-by-claim reproduction
 
 ![Equal versus adaptive interval length](images/01_headline_interval_length.svg)
 
@@ -6,7 +6,9 @@ The central question is deceptively simple: if an LLM judge makes systematic
 mistakes, can we correct its reported score, attach honest uncertainty, and
 spend a limited human-calibration budget efficiently? This reproduction tests
 the paper's five judged claims on CPU, using exact derivations where the claim
-is mathematical and paper-scale Monte Carlo where the claim is empirical.
+is mathematical and paper-scale Monte Carlo where the claim is empirical. It
+is an independent evidence audit, not the authors' implementation or a new
+live evaluator score.
 
 The strongest empirical result is visible above. At the paper's
 `n=1000,m=200,q0=.7,q1=.9` setting, Algorithm 1 shortened the mean adjusted
@@ -32,7 +34,7 @@ theta_hat = (p_hat + q0_hat - 1) / (q0_hat + q1_hat - 1)
 ```
 
 The important implementation detail is that `q0_hat` and `q1_hat` are also
-estimated. Equation 8 therefore adds three uncertainty terms: test prevalence,
+estimated. Equation 10 therefore adds three uncertainty terms: test prevalence,
 specificity calibration, and sensitivity calibration. The fixed runner first
 regenerates the original 21-by-10,000 bias/coverage study, then executes every
 new fail-closed verifier in order.
@@ -113,15 +115,15 @@ in all 42 theta–seed rows.
 
 | Claim | Paper evidence | Observed evidence | Assessment |
 | --- | --- | --- | --- |
-| 1 — plug-in correction | Equation 7 | naive max bias 0.300126; adjusted interior max 0.005843 | **VERIFIED** |
-| 2 — three-source Wald CI | Equations 8–11 | coverage 0.9363–0.9617; omission control rejected | **VERIFIED** |
-| 3 — strict bias ordering | Proposition 5.1 | exact allowed `q=1` equality counterexample | **FALSIFIED** |
-| 4 — optimal allocation ratio | Proposition 5.2 | symbolic limit plus 6/6 exhaustive matches | **VERIFIED** |
-| 5 — paper-scale Monte Carlo | Section 6.1, Figure 5 | 4.693% aggregate reduction; pointwise exceptions disclosed | **VERIFIED** |
+| 1 — plug-in correction | Equation 5 | naive max bias 0.300126; adjusted interior max 0.005843 | **VERIFIED_SCOPED** |
+| 2 — three-source Wald CI | Equations 6–8 and 10 | coverage 0.9363–0.9617; omission control rejected | **VERIFIED_SCOPED** |
+| 3 — strict bias ordering | Proposition 5.1 | exact allowed `q=1` equality counterexample | **FALSIFIED_AS_WRITTEN** |
+| 4 — optimal allocation ratio | Proposition 5.2 | symbolic limit plus 6/6 exhaustive matches | **VERIFIED_ASYMPTOTIC** |
+| 5 — paper-scale Monte Carlo | Section 6.1, Figure 5 | 4.693% aggregate reduction; pointwise exceptions disclosed | **VERIFIED_SCOPED_AGGREGATE** |
 
-No claim is marked toy, skipped, or inconclusive. “FALSIFIED” is used only
-because the Claim 3 counterexample satisfies every written assumption and
-contradicts the strict quantified conclusion.
+No claim is skipped or hidden behind an aggregate score. “FALSIFIED_AS_WRITTEN”
+is used only because the Claim 3 counterexample satisfies every written
+assumption and contradicts the strict quantified conclusion.
 
 ## Reproducibility, compute, and cost
 
@@ -140,13 +142,26 @@ conservative campaign ceiling of **$0.0030**. No GPU or LLM API was used.
 
 Important lineage:
 
-- [Frozen judged baseline](https://github.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/tree/orx/frozen-judged-baseline)
-- [Exact Claim 3 audit](https://github.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/tree/orx/claim-3-exact-proposition-audit)
-- [Claim 4 allocation certificate](https://github.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/tree/orx/claim-4-allocation-optimality-certificate)
-- [Frozen Claim 5 evidence](https://github.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/tree/orx/claim-5-frozen-evidence-and-independent-checker)
-- [Evaluator-visible release candidate](https://github.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/tree/orx/evaluator-visible-release-candidate)
+- [Frozen judged baseline](https://github.com/MachineLearning-Nerd/icml26-llm-judge-reporting/tree/baseline/judged-6-of-10)
+- [Exact Claim 3 audit](https://github.com/MachineLearning-Nerd/icml26-llm-judge-reporting/tree/audit/claim-3-falsification)
+- [Claim 4 allocation certificate](https://github.com/MachineLearning-Nerd/icml26-llm-judge-reporting/tree/audit/claim-4-optimality)
+- [Paper-scale Claim 5 experiment](https://github.com/MachineLearning-Nerd/icml26-llm-judge-reporting/tree/experiment/claim-5-paper-scale)
+- [Frozen Claim 5 evidence](https://github.com/MachineLearning-Nerd/icml26-llm-judge-reporting/tree/audit/claim-5-frozen-evidence)
+- [Evaluator-visible release](https://github.com/MachineLearning-Nerd/icml26-llm-judge-reporting/tree/release/evaluator-visible)
 
 The previously judged Hugging Face revision remains an immutable subset of the
 candidate. Current pages put exact contracts, raw evidence, executable
 verifiers, controls, limitations, hashes, seeds, and compute inline where an
 evaluator can find them from the landing page.
+
+## Citation and thanks
+
+The paper citation is Chungpa Lee, Thomas Zeng, Jongwon Jeong, Jy-yong Sohn,
+and Kangwook Lee, “How to Correctly Report LLM-as-a-Judge Evaluations,” arXiv
+preprint arXiv:2511.21140v4, 2026. The repository’s machine-readable citation
+and the full author list are in [`CITATION.cff`](../../CITATION.cff).
+
+Thank you to the authors for releasing a clear formulation and an upstream
+implementation. That made it possible to audit the estimator, uncertainty
+terms, allocation argument, and theorem boundary with small, inspectable
+artifacts.

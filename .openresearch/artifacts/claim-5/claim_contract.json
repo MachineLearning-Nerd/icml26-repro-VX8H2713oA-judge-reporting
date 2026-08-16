@@ -17,7 +17,7 @@
   },
   "machine_predicates": [
     "The adjusted estimator has lower maximum absolute bias than the naive estimator, and interior maximum absolute bias below 0.01.",
-    "At every theta-seed row, adjusted Equation 8 coverage lies in the predeclared Monte Carlo compatibility band [0.94,0.98] around nominal 0.95.",
+    "At every theta-seed row, adjusted Equation 6 coverage lies in the predeclared Monte Carlo compatibility band [0.94,0.98] around nominal 0.95.",
     "Averaged over the complete theta grid and both independent seeds, Algorithm 1 has a shorter mean interval than equal allocation and the paired 95% Monte Carlo interval for the mean difference is strictly below zero.",
     "A reversed-allocation control is significantly longer than Algorithm 1 at every theta-seed row."
   ],

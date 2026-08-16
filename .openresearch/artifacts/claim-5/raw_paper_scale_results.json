@@ -1,6 +1,6 @@
 {
   "contract": {
-    "interval": "Equation 8 add-two adjusted Wald, center shift, and [0,1] clipping",
+    "interval": "Equation 6 add-two adjusted Wald, Equation 8 center shift, and [0,1] clipping",
     "m": 200,
     "m_pilot_per_label": 10,
     "n": 1000,

@@ -281,7 +281,7 @@ def generate() -> dict[str, object]:
             "theta_grid": [rounded(theta) for theta in THETAS],
             "seeds": list(SEEDS),
             "interval": (
-                "Equation 8 add-two adjusted Wald, center shift, "
+                "Equation 6 add-two adjusted Wald, Equation 8 center shift, "
                 "and [0,1] clipping"
             ),
         },

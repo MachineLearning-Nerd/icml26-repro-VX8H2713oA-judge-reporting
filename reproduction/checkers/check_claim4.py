@@ -56,7 +56,7 @@ def integer_allocation(ratio: float, budget: int = BUDGET) -> int:
 def width2_objective(
     m0: int, p: float, q0: float, q1: float, budget: int = BUDGET
 ) -> float:
-    """Allocation-dependent squared-width factor in Equation 8."""
+    """Allocation-dependent squared-width factor in Equation 6."""
     m1 = budget - m0
     theta = theta_tilde(p, q0, q1)
     numerator = (

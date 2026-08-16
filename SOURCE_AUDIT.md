@@ -9,13 +9,17 @@ browser User-Agent.
 | arXiv source archive | `725428d9b37c61591d82ae0cfc86766ccd937fc37f6a7eb7ba04103b18a6c019` |
 | arXiv v4 PDF | `6ab274474e536811445aa2fe4d472abec2bcbd08513c42b598240317abbaa63c` |
 
-The authors' public repository was inspected at
-`082884d075188bed2f2645234fa2cc3050a517c5`.
+The authors' public repository
+([`UW-Madison-Lee-Lab/LLM-judge-reporting`](https://github.com/UW-Madison-Lee-Lab/LLM-judge-reporting))
+was inspected at `082884d075188bed2f2645234fa2cc3050a517c5`.
 
 Important anchors:
 
-- Equation 7: plug-in point estimator.
-- Equations 8–11: adjusted Wald interval and three-source variance.
+- Equation 5: plug-in point estimator (with Equation 4 giving the known-rate
+  form).
+- Equations 6–8 and 10: adjusted Wald interval, center adjustment, and
+  three-source variance. Equation 11 is the separate parameter-regime
+  comparison with human-only evaluation.
 - Proposition 5.1 (`thm:bias`): `m:=2m0=2m1`, `q:=q0=q1`,
   `0.5<q<=1`, displayed scale `2q/(2q-1)^2`, strict bias ordering for every
   theta. The live judge paraphrase omitted the leading factor two.

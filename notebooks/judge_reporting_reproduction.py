@@ -16,7 +16,7 @@ def _(mo):
     mo.md(r"""
     # Correctly reporting LLM-as-a-judge evaluations
 
-    ![Headline evidence](https://raw.githubusercontent.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/main/reports/judge-reporting/images/01_headline_interval_length.svg)
+    ![Headline evidence](https://raw.githubusercontent.com/MachineLearning-Nerd/icml26-llm-judge-reporting/main/reports/judge-reporting/images/01_headline_interval_length.svg)
 
     **Observed first:** at the paper's exact Monte Carlo scale, adaptive
     calibration shortened complete-grid mean interval length from
@@ -158,7 +158,7 @@ def _(mo):
 
     ## Evidence
 
-    - [Illustrated report](https://github.com/MachineLearning-Nerd/icml26-repro-VX8H2713oA-judge-reporting/blob/main/reports/judge-reporting/report.md)
+    - [Illustrated report](https://github.com/MachineLearning-Nerd/icml26-llm-judge-reporting/blob/main/reports/judge-reporting/report.md)
     - [Frozen Claim 5 JSON](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-5/raw_paper_scale_results.json)
     - [Exact Claim 3 certificate](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-3/raw_exact_certificate.json)
     - [Claim 4 allocation sweep](https://huggingface.co/spaces/DineshAI/VX8H2713oA/resolve/main/evidence/claim-4/raw_allocation_sweep.csv)

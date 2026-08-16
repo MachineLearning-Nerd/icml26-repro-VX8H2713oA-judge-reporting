@@ -5,7 +5,8 @@ of the 21 paper theta values. Each replication:
 
 1. draws true test labels, then noisy judge labels;
 2. draws an independent `100/100` equal calibration;
-3. computes the clipped plug-in point estimate and adjusted Equation 8 CI;
+3. computes the clipped Equation 5 plug-in point estimate and adjusted
+   Equation 6 CI, including the Equation 8 center shift;
 4. draws ten pilot examples per true label;
 5. applies Algorithm 1's add-one/add-two pilot smoothing, paper allocation
    ratio, nearest-integer rounding, and pilot clamp;

@@ -47,7 +47,7 @@ def adjusted_interval(
     m0: np.ndarray | int,
     m1: np.ndarray | int,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
-    """Equation 8 including add-two adjustment, center shift, and clipping."""
+    """Equation 6 with add-two adjustment, Equation 8 center shift, and clipping."""
     m0_array = np.asarray(m0)
     m1_array = np.asarray(m1)
     p_tilde = (N * p_hat + Z**2 / 2) / (N + Z**2)
@@ -281,7 +281,7 @@ def generate() -> dict[str, object]:
             "theta_grid": [rounded(theta) for theta in THETAS],
             "seeds": list(SEEDS),
             "interval": (
-                "Equation 8 add-two adjusted Wald, center shift, "
+                "Equation 6 add-two adjusted Wald, Equation 8 center shift, "
                 "and [0,1] clipping"
             ),
         },

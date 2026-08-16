@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-llm-judge-reporting",
+  "paper": {
+    "title": "How to Correctly Report LLM-as-a-Judge Evaluations",
+    "arxiv": "2511.21140",
+    "version": "v4",
+    "authors": [
+      "Chungpa Lee",
+      "Thomas Zeng",
+      "Jongwon Jeong",
+      "Jy-yong Sohn",
+      "Kangwook Lee"
+    ],
+    "pdf_sha256": "6ab274474e536811445aa2fe4d472abec2bcbd08513c42b598240317abbaa63c"
+  },
+  "overall_status": "VERIFIED_SCOPED_WITH_FALSIFIED_CLAIM",
+  "live_evaluator": {
+    "historical_score": "6/10",
+    "space": "DineshAI/VX8H2713oA",
+    "revision": "b583b425b31f5a21853b6093164cfe96d9a6548b",
+    "interpretation": "historical_record_only"
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "paper_anchor": "Section 4, Equation 5",
+      "collection_status": "VERIFIED_SCOPED",
+      "terminal_verdict": "VERIFIED",
+      "evidence": [
+        "outputs/bias_coverage.csv",
+        "outputs/summary.json",
+        ".openresearch/artifacts/claim-1/claim_contract.json",
+        ".openresearch/artifacts/claim-1/independent_checker_output.txt",
+        ".openresearch/artifacts/claim-1/negative_control_output.txt"
+      ]
+    },
+    {
+      "id": "C2",
+      "paper_anchor": "Section 4, Equations 6-8 and 10",
+      "collection_status": "VERIFIED_SCOPED",
+      "terminal_verdict": "VERIFIED",
+      "evidence": [
+        "outputs/bias_coverage.csv",
+        "outputs/summary.json",
+        ".openresearch/artifacts/claim-2/claim_contract.json",
+        ".openresearch/artifacts/claim-2/independent_checker_output.txt",
+        ".openresearch/artifacts/claim-2/negative_control_output.txt"
+      ]
+    },
+    {
+      "id": "C3",
+      "paper_anchor": "Section 5.1, Proposition 5.1",
+      "collection_status": "FALSIFIED_AS_WRITTEN",
+      "terminal_verdict": "FALSIFIED",
+      "evidence": [
+        ".openresearch/artifacts/claim-3/claim_contract.json",
+        ".openresearch/artifacts/claim-3/raw_exact_certificate.json",
+        ".openresearch/artifacts/claim-3/independent_checker_output.txt",
+        ".openresearch/artifacts/claim-3/negative_control_output.txt"
+      ]
+    },
+    {
+      "id": "C4",
+      "paper_anchor": "Section 5.2, Proposition 5.2",
+      "collection_status": "VERIFIED_ASYMPTOTIC",
+      "terminal_verdict": "VERIFIED",
+      "evidence": [
+        ".openresearch/artifacts/claim-4/claim_contract.json",
+        ".openresearch/artifacts/claim-4/symbolic_certificate.json",
+        ".openresearch/artifacts/claim-4/raw_allocation_sweep.csv",
+        ".openresearch/artifacts/claim-4/independent_checker_output.txt",
+        ".openresearch/artifacts/claim-4/negative_control_output.txt"
+      ]
+    },
+    {
+      "id": "C5",
+      "paper_anchor": "Section 6.1, Figure 5",
+      "collection_status": "VERIFIED_SCOPED_AGGREGATE",
+      "terminal_verdict": "VERIFIED",
+      "evidence": [
+        ".openresearch/artifacts/claim-5/claim_contract.json",
+        ".openresearch/artifacts/claim-5/raw_paper_scale_results.json",
+        ".openresearch/artifacts/claim-5/independent_checker_output.txt",
+        ".openresearch/artifacts/claim-5/negative_control_output.txt"
+      ]
+    }
+  ],
+  "official_implementation": {
+    "repository": "UW-Madison-Lee-Lab/LLM-judge-reporting",
+    "commit": "082884d075188bed2f2645234fa2cc3050a517c5"
+  },
+  "attribution": {
+    "name": "MachineLearning-Nerd",
+    "email": "MachineLearning-Nerd@users.noreply.github.com",
+    "coauthor_trailers_allowed": false
+  }
+}

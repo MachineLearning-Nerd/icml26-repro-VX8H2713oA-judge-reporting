@@ -7,7 +7,7 @@ The paper permits `q=1`; `m=2m0=2m1`; and the displayed threshold is exactly
 `2`, so `m` is 500 times that threshold.
 
 Every calibration Bernoulli draw succeeds at `q=1`. Therefore
-`q0_hat=q1_hat=1` with probability one and Equation 7 reduces identically to
+`q0_hat=q1_hat=1` with probability one and Equation 5 reduces identically to
 `theta_hat=p_hat` for every possible test sample. The independent checker
 enumerates all 21 values of the binomial count using `fractions.Fraction`,
 proves their probabilities sum to one, and computes both expectations as

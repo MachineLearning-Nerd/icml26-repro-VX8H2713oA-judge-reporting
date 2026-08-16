@@ -1,6 +1,6 @@
 # Claim 4 method
 
-Let the allocation-dependent part of squared Equation 8 width be
+Let the allocation-dependent part of squared Equation 6 width be
 `A/x+B/(M-x)`, where `x=m0_tilde`,
 `A=(1-theta_tilde)^2 q0_tilde(1-q0_tilde)`, and
 `B=theta_tilde^2 q1_tilde(1-q1_tilde)`.
@@ -11,7 +11,7 @@ Differentiation gives the unique continuous optimum
 sqrt(q0_tilde(1-q0_tilde)/(q1_tilde(1-q1_tilde)))`.
 
 Write `q0_tilde=1-a epsilon`, `q1_tilde=1-b epsilon` for fixed positive
-`a,b`. Equation 8's adjusted estimator has `theta_tilde -> p_tilde`, while
+`a,b`. Equation 7's adjusted estimator has `theta_tilde -> p_tilde`, while
 `sqrt(q0_tilde/q1_tilde)->1`. The exact ratio therefore converges to
 `(1/p_tilde-1)sqrt((1-q0_tilde)/(1-q1_tilde))`, exactly the proposition.
 

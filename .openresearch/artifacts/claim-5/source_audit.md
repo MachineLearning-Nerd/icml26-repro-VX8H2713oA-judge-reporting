@@ -12,7 +12,7 @@ The paper specifies:
 - equal `m0=m1=100` unless adaptive allocation is being tested;
 - 10,000 replications;
 - Algorithm 1, with an example pilot size of 10 per label;
-- the adjusted Equation 8 interval.
+- the adjusted Equation 6 interval, with the Equation 8 center shift.
 
 The results text says the adjusted estimator closely matches truth across the
 grid, adjusted coverage is close to nominal 95%, and Algorithm 1 “yields

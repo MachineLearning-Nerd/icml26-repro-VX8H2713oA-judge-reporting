@@ -1,7 +1,7 @@
 {
   "claim_id": 4,
   "paper_version": "arXiv:2511.21140v4",
-  "source_anchor": "Section 5.2, Proposition 5.2 (label thm:allocation), Equation 8, and Appendix Algorithm 1",
+  "source_anchor": "Section 5.2, Proposition 5.2 (label thm:allocation), Equation 6, and Appendix Algorithm 1",
   "statement_type": "asymptotic allocation optimum",
   "assumptions": [
     "p_tilde is in (0,1)",
